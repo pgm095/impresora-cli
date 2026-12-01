@@ -1,0 +1,14 @@
+[moonraker]
+url = "http://printer.example:7125"
+
+[snapshot]
+command = ["curl", "--fail", "--silent", "--show-error", "http://printer.example/webcam/?action=snapshot"]
+
+[slicer]
+command = ["flatpak", "run", "com.prusa3d.PrusaSlicer"]
+display = ":1"
+center = [117.5, 117.5]
+
+[profiles]
+rapido = "profiles/pla-fast.ini"
+normal = "profiles/pla-normal.ini"
